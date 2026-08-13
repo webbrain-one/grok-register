@@ -1,3 +1,6 @@
+
+</think>
+
 # Grok-Register
 
 Grok 免费号 **注册 → OAuth → 自动入池** 二合一 CLI（Go）。
@@ -304,7 +307,7 @@ sudo /opt/cloakbrowser-venv/bin/pip install -r scripts/requirements-turnstile.tx
 | 命令 | 说明 |
 |------|------|
 | `grok start` | 交互询问：注册数量 + 并发线程(1–8) |
-| `grok start -t N --thread M` | 目标 N（1–10000）；线程 M（1–8）；**计数 = CPA 探活成功数** |
+| `grok start -t N --thread M` | 目标 N（1–100000）；线程 M（1–8）；**计数 = CPA 探活成功数** |
 | `grok status` | 未运行 / 运行中 / 错误；进度、线程、当前步骤 |
 | `grok logs` | 最近一次完整日志 |
 | `grok logs -f` | 实时跟踪日志 |
